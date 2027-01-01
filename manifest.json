@@ -1,22 +1,24 @@
 {
-  "name": "MAISON ZEEMAH & co",
+  "name": "Maison Zeemah",
   "short_name": "Maison Zeemah",
   "description": "Perfumes, fragrances, body mists, jewellery, rings, and accessories in Nigeria.",
   "start_url": "/maison-zeemah/",
   "scope": "/maison-zeemah/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#111111",
+  "background_color": "#1a1a1a",
+  "theme_color": "#1a1a1a",
   "icons": [
     {
-      "src": "image.jpeg",
+      "src": "/maison-zeemah/icon-192.png",
       "sizes": "192x192",
-      "type": "image/jpeg"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "perfume.jpeg",
+      "src": "/maison-zeemah/icon-512.png",
       "sizes": "512x512",
-      "type": "image/jpeg"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
