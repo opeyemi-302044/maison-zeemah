@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.opeyemi_302044.twa",
+        "sha256_cert_fingerprints": ["2C:63:8C:07:A1:CA:60:2D:37:30:14:81:84:31:23:99:77:D9:BE:8D:B7:0E:F9:79:44:CE:85:0C:F5:FC:81:C0"]
+      }
+    }]
